@@ -1,0 +1,23 @@
+.btn-container{
+    width: 100%;
+}
+
+.btn-group{
+    display: flex;
+}
+
+.btn{
+    width: 25%;
+    padding: 10px;
+    margin: 5px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 5px;
+    background-color: #f0f0f0;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-long{
+    width: 50%;
+}
